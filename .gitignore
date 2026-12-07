@@ -1,0 +1,17 @@
+# Large datasets
+*.csv
+*.xlsx
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
